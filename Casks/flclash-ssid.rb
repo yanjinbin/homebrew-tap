@@ -1,18 +1,18 @@
 cask "flclash-ssid" do
-  version "0.9.5,2026120502"
+  version "0.9.5,2026120802"
 
   name "FlClash"
   desc "Proxy client with Wi-Fi SSID mode rules"
   homepage "https://github.com/yanjinbin/FlClash-SSID"
 
   on_arm do
-    sha256 "1b027fa06d2174e66782aae75e9e8274c3b8a46f7995f4cfba5d79bae12fe70a"
-    url "https://github.com/yanjinbin/FlClash-SSID/releases/download/ssid-0.9.5-2026120502/FlClash-0.9.5-macos-arm64.dmg"
+    sha256 "e9df3ee4c1605a0ecd72aaccc1d3dcd71c82cdec5c3b1d79106256ba4163790d"
+    url "https://github.com/yanjinbin/FlClash-SSID/releases/download/ssid-0.9.5-2026120802/FlClash-0.9.5-macos-arm64.dmg"
   end
 
   on_intel do
-    sha256 "b0bc3492ed176a7ea62b02727332885a2fe813a3d3a460474363b9807eb66e34"
-    url "https://github.com/yanjinbin/FlClash-SSID/releases/download/ssid-0.9.5-2026120502/FlClash-0.9.5-macos-amd64.dmg"
+    sha256 "e94c08965c4c8ea26e351edacc5ae64adf775c13df3f3b38056dcaa521e09ebb"
+    url "https://github.com/yanjinbin/FlClash-SSID/releases/download/ssid-0.9.5-2026120802/FlClash-0.9.5-macos-amd64.dmg"
   end
 
   conflicts_with cask: "flclash"
